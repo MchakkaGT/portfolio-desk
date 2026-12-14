@@ -83,6 +83,8 @@ Each clone uses its own local databases and its owner's authenticated connection
 
 The ignore rules exclude local databases, common exports, credentials, logs and environment files from ordinary commits. Inspect changes before committing because Git can still force-add ignored files. Connected brokerage and AI services receive the information needed for your requests under your own accounts. Read [SECURITY.md](SECURITY.md) before sharing logs, screenshots or exports.
 
+Public source updates pass an explicit file allowlist, privacy scans and automated tests before publication.
+
 ## Development
 
 ```sh
