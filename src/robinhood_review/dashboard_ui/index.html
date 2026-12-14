@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Portfolio Desk</title><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+  <a href="#overview" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 3 6-8M15 6h5v5"/></svg></span><span>Portfolio Desk<small>Research workspace</small></span></a>
+  <nav aria-label="Workspace"><a href="#overview" data-page="overview"><span data-icon="overview"></span> Overview</a><a href="#research" data-page="research"><span data-icon="research"></span> Research</a><a href="#trades" data-page="trades"><span data-icon="trades"></span> Trade review</a><a href="#journal" data-page="journal"><span data-icon="journal"></span> Decision journal</a><a href="#practice" data-page="practice"><span data-icon="trades"></span> Paper lab</a></nav>
+  <div class="side-bottom"><div class="connection"><span class="dot"></span><div><strong>Robinhood</strong><small>Local · Read only</small></div></div></div>
+</aside>
+<div class="shell"><header class="topbar"><span id="breadcrumb">Workspace / Overview</span><div><button id="copy" class="btn ghost" type="button">Copy chat prompt</button><button id="refresh" class="btn primary" type="button"><span data-icon="refresh"></span> Refresh Robinhood</button></div></header><main id="main" tabindex="-1"><p class="muted" role="status">Loading your workspace…</p></main></div>
+<dialog id="dialog"><div id="dialog-content"></div></dialog><div id="toast" class="toast" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,3 @@
+# Portfolio Desk otherwise uses the Python standard library.
+# Windows normally lacks the IANA time-zone database required by zoneinfo.
+tzdata>=2025.2,<2028; sys_platform == "win32"

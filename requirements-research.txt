@@ -1,0 +1,7 @@
+# Optional offline verification only; do not add to the production worker env.
+# Verified official PyPI releases, 2026-11-18; both support Python 3.13.
+# vectorbt: Apache-2.0 with Commons Clause (commercial restrictions apply).
+# pandas-ta-classic: MIT. Their transitive numerical stacks are intentionally
+# isolated from the stdlib Portfolio Desk runtime.
+vectorbt==1.2.1
+pandas-ta-classic==0.9.0

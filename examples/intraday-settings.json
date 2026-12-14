@@ -1,0 +1,10 @@
+{
+  "research_budget": {"total": 6, "optional": 2},
+  "cooldown_minutes": 30,
+  "extended_thresholds": {
+    "min_move_pct": 1.2,
+    "min_relative_move_pp": 0.65,
+    "min_relative_volume": 2.0,
+    "min_volatility_multiple": 2.0
+  }
+}
